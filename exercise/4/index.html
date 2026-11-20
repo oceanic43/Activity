@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Exercise 04</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+</head>
+<body>
+    <main class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-6 col-md-8 col-sm-12">
+
+                <div class="card border-info">
+
+                    <div class="card-header bg-info text-white fs-3 fw-bold">
+                        Student Registration Form
+                    </div>
+
+                    <div class="card-body p-4">
+
+                        <form action="" method="get">
+                            <div class="mb-3">
+                                <label for="studentName"
+                                       class="form-label fw-bold">
+                                    Student Name
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="studentName"
+                                       placeholder="Enter your full name"
+                                       required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="studentEmail"
+                                       class="form-label fw-bold">
+                                    Email Address
+                                </label>
+
+                                <input type="email"
+                                       class="form-control"
+                                       id="studentEmail"
+                                       placeholder="Enter your email"
+                                       required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="studentCourse"
+                                       class="form-label fw-bold">
+                                    Select Course
+                                </label>
+
+                                <select class="form-select"
+                                        id="studentCourse"
+                                        required>
+                                    <option value="" selected disabled>
+                                        Choose your course
+                                    </option>
+                                    <option value="BSIT">
+                                        BS Information Technology
+                                    </option>
+                                    <option value="BSCS">
+                                        BS Computer Science
+                                    </option>
+                                    <option value="BSED">
+                                        BS Education
+                                    </option>
+                                </select>
+                            </div>
+
+                            <div class="btn-container">
+                                <button type="submit"
+                                        class="btn btn-info w-100 text-white fw-semibold">
+                                    Submit Registration
+                                </button>
+                            </div>
+
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js">
+    </script>
+</body>
+</html>
+cdnjs.cloudflare.com
