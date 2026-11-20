@@ -1,0 +1,55 @@
+/* css */
+
+body{
+    color: #000;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+
+}
+
+.title{
+    text-transform: uppercase;
+}
+.text-center{
+    text-align: center!important;
+}
+.bio{
+    text-align: justify;
+    font-size: 20px;
+}
+.box{
+    padding: 10px;
+    background-color: #f2f2f2;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.btn{
+    line-height: 2;
+    font-size: 15px;
+    border: 1px solid black ;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.btn-Facebook{
+    background-color: rgb(140, 140, 242);
+    color: #000;
+}
+.btn-Facebook:hover{
+    background-color: rgb(27, 25, 154);
+    color: #ffffff;
+}
+.btn-Instagram{
+    background-color: pink;
+    color: #000;
+}
+.btn-Tiktok{
+    background-color: #0e0d0d;
+    color: #fff;
+}
