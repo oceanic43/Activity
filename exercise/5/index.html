@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Campus Club | IT10 Exercise 5</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Header and navigation -->
+    <header class="site-header container" id="top">
+      <a class="brand" href="#top" aria-label="Campus Club home">Campus Club</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#activities">Activities</a>
+        <a class="nav-join" href="#join">Join Us</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- About section -->
+      <section class="hero container" id="about">
+        <div class="hero-copy">
+          <p class="campus-name">Student life at UM Digos College</p>
+          <h1>Your campus. <span>Your people.</span> <em>Your story.</em></h1>
+          <p class="hero-description">
+            Meet people outside your course, try something new, and make the most of your time
+            at UM Digos College.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#join">Join Us</a>
+            <a class="text-link" href="#activities">Explore activities</a>
+          </div>
+        </div>
+
+        <figure class="campus-photo">
+          <img src="images/um-digos-entrance.webp" width="3001" height="1999"
+            alt="The UM Digos College sign above the campus entrance, framed by trees and a flagpole">
+          <figcaption>
+            <span>Roxas Extension, Digos City</span>
+            <a href="https://digos.umindanao.edu.ph/">Photo from UM Digos College</a>
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Activities section -->
+      <section class="activities container" id="activities">
+        <div class="activities-intro">
+          <p class="section-label">Activities</p>
+          <h2>There’s more to college than classes.</h2>
+          <p class="activities-description">
+            Looking for something to do between classes? Here are a few ideas to try with your classmates.
+          </p>
+        </div>
+
+        <ol class="activity-list" role="list">
+          <li>
+            <span class="activity-number" aria-hidden="true">01</span>
+            <article>
+              <h3>Community Events</h3>
+              <p>Help with a cleanup drive, volunteer, or lend a hand around campus.</p>
+            </article>
+          </li>
+          <li>
+            <span class="activity-number" aria-hidden="true">02</span>
+            <article>
+              <h3>Creative Workshops</h3>
+              <p>Go on a photo walk or spend an afternoon sketching together.</p>
+            </article>
+          </li>
+          <li>
+            <span class="activity-number" aria-hidden="true">03</span>
+            <article>
+              <h3>Student Sports</h3>
+              <p>Take a study break with a casual game of volleyball or badminton.</p>
+            </article>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Join Us section -->
+      <section class="join-section container" id="join">
+        <div class="join-copy">
+          <h2>Want to get involved?</h2>
+          <p>Try the signup form with a sample name and email.</p>
+          <figure class="join-photo">
+            <img src="images/um-digos-students.jpg" width="1000" height="750"
+              alt="UM Digos students gathered around a table at the Arts and Sciences assembly">
+            <figcaption>
+              <a href="https://digos.umindanao.edu.ph/news/das-welcomes-students-for-academic-year-2026-2027">
+                Photo from the Arts and Sciences assembly
+              </a>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Join Us form. The inputs have no name attributes, so their values are left out of the submission. -->
+        <form class="join-form" action="about:blank" target="join-demo" aria-describedby="form-note">
+          <div class="field">
+            <label for="name">Name <span aria-hidden="true">*</span></label>
+            <input id="name" type="text" autocomplete="name" placeholder="Your full name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email <span aria-hidden="true">*</span></label>
+            <input id="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <button class="button form-button" type="submit">Try the signup</button>
+          <p class="form-note" id="form-note">Classroom demo. No information is sent.</p>
+        </form>
+        <!-- A valid demo submission opens a blank page inside this hidden frame. -->
+        <iframe name="join-demo" title="Class demo form target" hidden></iframe>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer container">
+      <p>Campus Club · IT10 Exercise 5 student project</p>
+      <a href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>

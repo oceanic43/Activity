@@ -1,0 +1,458 @@
+/* General page styles */
+:root {
+  --cream: #fff9f2;
+  --plum: #392330;
+  --muted-plum: #594552;
+  --raspberry: #97234c;
+  --gold: #f6c85f;
+  --line: #d9c7cd;
+  color: var(--plum);
+  background: var(--cream);
+  font-family: system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+
+h1,
+h2,
+.activity-list h3,
+.brand {
+  font-family: Georgia, serif;
+}
+
+h2 {
+  font-size: clamp(2.15rem, 4.1vw, 3.8rem);
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+
+a {
+  color: inherit;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+/* Centers each section and leaves room at the sides. */
+.container {
+  width: calc(100% - 80px);
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* Header and navigation */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 28px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px clamp(16px, 3vw, 36px);
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+nav a,
+.site-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration-color: transparent;
+  text-underline-offset: 4px;
+}
+
+nav a:hover,
+.site-footer a:hover {
+  color: var(--raspberry);
+  text-decoration-color: currentColor;
+}
+
+.nav-join {
+  color: var(--raspberry);
+  text-decoration-color: currentColor;
+}
+
+/* Hero section */
+.hero {
+  /* Places the text and photo side by side. */
+  display: flex;
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
+  padding: clamp(48px, 6vw, 86px) 0;
+}
+
+.hero-copy {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.campus-name {
+  margin-bottom: 20px;
+  color: var(--raspberry);
+  font-size: 0.83rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* clamp() lets the headline grow with the screen, within a minimum and maximum. */
+h1 {
+  font-size: clamp(2.5rem, 5.5vw, 4.65rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+}
+
+h1 span,
+h1 em {
+  display: block;
+}
+
+h1 em {
+  color: var(--raspberry);
+}
+
+.hero-description {
+  max-width: 42ch;
+  margin-top: 24px;
+  color: var(--muted-plum);
+  font-size: 1.05rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  margin-top: 28px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 8px 22px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: var(--raspberry);
+  color: white;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #79163a;
+}
+
+.text-link {
+  padding-block: 10px;
+  color: var(--raspberry);
+  font-weight: 700;
+  text-underline-offset: 4px;
+}
+
+.campus-photo {
+  flex: 0 1 52%;
+  min-width: 0;
+}
+
+.campus-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  /* Fills the photo area without stretching the image. */
+  object-fit: cover;
+  border-radius: 6px 6px 0 0;
+  background: #ebe3f7;
+}
+
+.campus-photo figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 16px;
+  padding: 10px 0;
+  border-top: 4px solid var(--gold);
+  border-bottom: 1px solid var(--line);
+  color: var(--muted-plum);
+  font-size: 0.8rem;
+}
+
+.campus-photo a,
+.join-photo a {
+  text-underline-offset: 3px;
+}
+
+/* Activities section */
+.activities {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(34px, 8vw, 112px);
+  padding: clamp(52px, 7vw, 96px) 0;
+  border-top: 1px solid var(--line);
+}
+
+.activities-intro {
+  flex: 0 1 39%;
+  min-width: 0;
+}
+
+.section-label {
+  margin-bottom: 16px;
+  color: var(--raspberry);
+  font-size: 0.8rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.activities-intro h2 {
+  max-width: 12ch;
+  font-size: clamp(2.5rem, 4.6vw, 4.1rem);
+  text-wrap: balance; /* Keeps the heading lines close in length. */
+}
+
+.activities-description {
+  max-width: 34ch;
+  margin-top: 20px;
+  color: var(--muted-plum);
+}
+
+.activity-list {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.activity-list li {
+  display: flex;
+  align-items: baseline;
+  gap: clamp(16px, 3vw, 36px);
+  padding: 25px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.activity-number {
+  flex: 0 0 2ch;
+  color: var(--raspberry);
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.activity-list h3 {
+  font-size: clamp(1.35rem, 2.35vw, 1.9rem);
+  line-height: 1.2;
+}
+
+.activity-list p {
+  margin-top: 7px;
+  color: var(--muted-plum);
+}
+
+/* Join Us section */
+.join-section {
+  display: flex;
+  border: 1px solid var(--line);
+  background: white;
+}
+
+.join-copy,
+.join-form {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: clamp(24px, 5vw, 68px);
+}
+
+.join-copy {
+  background: var(--plum);
+  color: var(--cream);
+}
+
+.join-copy p {
+  margin-top: 14px;
+}
+
+.join-photo {
+  margin-top: 24px;
+}
+
+.join-photo img {
+  display: block;
+  width: 100%;
+  height: clamp(145px, 16vw, 210px);
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.join-photo figcaption {
+  margin-top: 9px;
+  color: var(--gold);
+  font-size: 0.8rem;
+}
+
+.join-form {
+  align-self: center;
+  background: white;
+}
+
+/* Adds space above the email field. */
+.field + .field {
+  margin-top: 18px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.field label span {
+  color: var(--raspberry);
+}
+
+.field input {
+  width: 100%;
+  min-height: 50px;
+  padding: 10px 13px;
+  border: 2px solid #806573;
+  border-radius: 6px;
+  background: white;
+  color: var(--plum);
+}
+
+.field input::placeholder {
+  color: #6b5763;
+  opacity: 1;
+}
+
+.form-button {
+  width: 100%;
+  margin-top: 22px;
+}
+
+.form-note {
+  margin-top: 10px;
+  color: var(--muted-plum);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* Footer */
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 20px;
+  padding: 25px 0;
+  color: var(--muted-plum);
+  font-size: 0.875rem;
+}
+
+.site-footer a {
+  color: var(--plum);
+  font-weight: 700;
+  text-decoration-color: currentColor;
+}
+
+/* Shows which link or form control has keyboard focus. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--raspberry);
+  outline-offset: 4px;
+}
+
+.join-photo a:focus-visible {
+  outline-color: var(--gold);
+}
+
+/* Mobile layout */
+@media (max-width: 760px) {
+  .container {
+    width: calc(100% - 40px);
+  }
+
+  .site-header {
+    padding: 16px 0;
+  }
+
+  .hero,
+  .activities,
+  .join-section {
+    /* Stacks the columns on smaller screens. */
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 11.5vw, 4.7rem);
+  }
+
+  .campus-photo img {
+    aspect-ratio: 3 / 2;
+  }
+
+  .activities {
+    gap: 28px;
+  }
+
+  .join-form {
+    align-self: stretch;
+  }
+
+  .join-copy {
+    padding-block: 34px;
+  }
+}
+
+/* Respects the visitor's reduced motion setting. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
